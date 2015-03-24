@@ -1,5 +1,4 @@
-# Zuoyou's part:
-## Game design:
+# Game design:
 
 The game is named as FART HIGH. The character farts as the engine to move up. Currently the character
 will fart automatically. And the character will have to shot to destroy the objects droping down. And
@@ -30,5 +29,3 @@ Test the game to fix bugs
 
 ### Week 7 (04/27 - 05/01):
 Finalize the game and finish the poster
-
-# Tung-keng's progress:
