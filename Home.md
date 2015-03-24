@@ -4,7 +4,7 @@ The game is named as FART HIGH. The character farts as the engine to move up. Cu
 will fart automatically. And the character will have to shot to destroy the objects droping down. And
 score is calculated by how high the character has reached.
 
-Targets:## 
+## Targets:
 1. Use gravity to control the movement of the character
 2. Touch to shoot
 
