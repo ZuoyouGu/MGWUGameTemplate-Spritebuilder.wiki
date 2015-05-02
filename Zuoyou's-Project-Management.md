@@ -13,20 +13,34 @@ The game is named as FLY HIGH. It's a shooting game where you have to shoot mete
 ### Week 1 (03/16 - 03/22):
 Get some materials and develop a test game
 
+_Comment: done simple shooting game, and get sprite picture from MakeSchool, great jobs!_
+
 ### Week 2 (03/23 - 03/29):
 Get proper elements for the ship, meteoroids and UFO, background...
+
+_Comment: Get picture for ship, meteoroids and UFO, and get picture for background from MakeSchool. However, the resolution for ship, meteoroids pictures are not good enough though..._
 
 ### Week 3 (03/30 - 04/05):
 Make the gravity works on the game
 
+_Comment: you made this Milestone bigger, not only just made sure gravity work, but also applied force and impulse on objects, and made sure the collision only happening between certain object types! Impressive work, dude._
+
 ### Week 4 (04/06 - 04/12):
 Make the shooting feature works
+
+_Comment: you used built-in particle system to come out special effect for every shooting, very cool!_
 
 ### Week 5 (04/13 - 04/19):
 Polish the elements and and some features if possible
 
+_Comment: you came out special techniques to made meteoroids and UFO to chase ships which enhances the difficultly of this game._
+
 ### Week 6 (04/20 - 04/26):
 Test the game to fix bugs
 
+_Comment: there are several bugs in this game. But you always can fix it very quickly, nice job!_
+
 ### Week 7 (04/27 - 05/01):
 Finalize the game and finish the poster
+
+_Comment: Has finished poster several weeks ago, and made sure game ready to go!_
