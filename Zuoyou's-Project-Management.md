@@ -23,7 +23,7 @@ _Comment: Get picture for ship, meteoroids and UFO, and get picture for backgrou
 ### Week 3 (03/30 - 04/05):
 Make the gravity works on the game
 
-_Comment: you made this Milestone bigger, not only just made sure gravity work, but also applied force and impulse on objects, and made sure the collision only happening between certain object types! Impressive work, dude._
+_Comment: He changed his goal this week, he doesn't want to use gravity to control the ship anymore!... but he did some other great advance in the game, like using the collision mask to make sure only certain types of objects will collide! Still pretty impressive._
 
 ### Week 4 (04/06 - 04/12):
 Make the shooting feature works
