@@ -37,7 +37,7 @@ _He did some improvements on the game and made the UI looked better. He meets th
 ### 04/27 - 05/01:
 1. Organize the code base and finish poster
 
-_He did some code structure organization. But he forgot to finish the poster this week... He doesn't meet the goal this week_
+_He did some code structure organization. But he forgot to finish the poster this week... He partially meets the goal this week_
 ### 05/02 - ?: (Added by Zuoyou)
 
 _He made the poster_
